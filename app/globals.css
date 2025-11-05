@@ -1,0 +1,29 @@
+/* ==========================================================
+   GLOBALS.CSS — FIXED VERSION
+   This setup disables Tailwind's auto color-scheme layer
+   and ensures dark mode works only via .dark class.
+   ========================================================== */
+
+/* 👇 Disable Tailwind’s built-in prefers-color-scheme behavior */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-scheme-dark: none;
+}
+
+/* 👇 Load Tailwind utilities */
+@import "tailwindcss";
+
+/* 👇 Your global tweaks */
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #a78bfa33;
+}
+
+/* Optional utility class for page layout */
+.container-hero {
+  @apply mx-auto max-w-6xl px-4;
+}
