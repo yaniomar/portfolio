@@ -3,7 +3,7 @@ import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
 const links = [
-    { href: "#about", label: "About" },
+    { href: "#timeline", label: "Timeline" },
     { href: "#skills", label: "Skills" },
     { href: "#contact", label: "Contact" },
 ];
